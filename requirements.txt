@@ -1,9 +1,31 @@
-streamlit==1.28.0
-pandas==2.0.3
-plotly==5.17.0
-numpy==1.24.3
-scikit-learn==1.3.0
-requests==2.31.0
-python-dotenv==1.0.0
-matplotlib==3.7.2
-seaborn==0.12.2
+# ============================================
+# PHP Vulnerability Detection System
+# Streamlit Cloud Dependencies
+# ============================================
+
+# Core Framework
+streamlit>=1.28.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization - IMPORTANT
+plotly>=5.17.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Type Hints
+typing-extensions>=4.7.0
+
+# Additional Utilities
+packaging>=23.0
