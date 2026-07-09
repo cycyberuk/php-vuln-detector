@@ -115,7 +115,7 @@
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/php-vuln-detector.git
+git clone https://github.com/cycyberuk/php-vuln-detector.git
 cd php-vuln-detector
 ```
 
@@ -374,17 +374,17 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📧 Contact & Support
 
 ### Issues & Bugs
-- [GitHub Issues](https://github.com/your-username/php-vuln-detector/issues)
+- [GitHub Issues](https://github.com/cycyberuk/php-vuln-detector/issues)
 
 ### Questions & Feedback
-- [Discussions](https://github.com/your-username/php-vuln-detector/discussions)
+- [Discussions](https://github.com/cycyberuk/php-vuln-detector/discussions)
 
 ### Academic Citation
 If you use this tool in academic research, please cite:
 
 ```
 Author's Implementation, "Ultimate PHP Vulnerability Detector," 2026.
-Available: https://github.com/your-username/php-vuln-detector
+Available: https://github.com/cycyberuk/php-vuln-detector
 ```
 
 ---
